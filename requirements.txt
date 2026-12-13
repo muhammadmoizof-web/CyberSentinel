@@ -1,0 +1,8 @@
+networkx==3.4.2
+pyvis==0.3.2
+pytest==8.3.5
+hypothesis==6.135.26
+matplotlib==3.10.8
+streamlit==1.41.1
+plotly==5.24.1
+pandas==2.2.3

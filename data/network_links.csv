@@ -1,0 +1,15 @@
+scenario,source,target
+reference_bank,WS,EMAIL
+reference_bank,WS,AUTH
+reference_bank,AUTH,DB
+reference_bank,DB,PAY
+reference_bank,DB,APP
+reference_bank,APP,WEB
+ransomware,VPN,IDENTITY
+ransomware,IDENTITY,DB
+ransomware,DB,ERP
+db_breach,KEYS,DB
+db_breach,DB,API
+phishing,EMAIL,CRM
+phishing,EMAIL,FILE
+large_synthetic,A01,A03

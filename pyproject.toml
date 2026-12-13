@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybersentinel-ai"
+version = "0.1.0"
+description = "Synthetic incident recovery planning educational prototype"
+requires-python = ">=3.10"
+dependencies = ["networkx>=3.2,<4", "matplotlib>=3.8,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

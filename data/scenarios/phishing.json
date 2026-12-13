@@ -1,0 +1,69 @@
+{
+  "name": "phishing",
+  "incident_type": "phishing",
+  "description": "Credential theft disruption; synthetic educational data.",
+  "assets": [
+    {
+      "id": "IAM",
+      "restore_hours": 2,
+      "cost_per_hour": 300,
+      "importance": 10,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.0
+    },
+    {
+      "id": "EMAIL",
+      "restore_hours": 3,
+      "cost_per_hour": 160,
+      "importance": 8,
+      "prerequisites": [
+        "IAM"
+      ],
+      "compromised": true,
+      "cvss": 4.7
+    },
+    {
+      "id": "HR",
+      "restore_hours": 2,
+      "cost_per_hour": 110,
+      "importance": 5,
+      "prerequisites": [
+        "IAM"
+      ],
+      "compromised": true,
+      "cvss": 5.4
+    },
+    {
+      "id": "CRM",
+      "restore_hours": 4,
+      "cost_per_hour": 220,
+      "importance": 8,
+      "prerequisites": [
+        "IAM"
+      ],
+      "compromised": true,
+      "cvss": 6.1
+    },
+    {
+      "id": "FILE",
+      "restore_hours": 3,
+      "cost_per_hour": 150,
+      "importance": 6,
+      "prerequisites": [
+        "IAM"
+      ],
+      "compromised": true,
+      "cvss": 6.8
+    },
+    {
+      "id": "WEB",
+      "restore_hours": 2,
+      "cost_per_hour": 80,
+      "importance": 4,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 7.5
+    }
+  ]
+}

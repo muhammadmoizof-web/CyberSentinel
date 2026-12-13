@@ -1,0 +1,69 @@
+{
+  "name": "db_breach",
+  "incident_type": "db_breach",
+  "description": "Customer database incident; synthetic educational data.",
+  "assets": [
+    {
+      "id": "KEYS",
+      "restore_hours": 2,
+      "cost_per_hour": 210,
+      "importance": 9,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.0
+    },
+    {
+      "id": "DB",
+      "restore_hours": 5,
+      "cost_per_hour": 460,
+      "importance": 10,
+      "prerequisites": [
+        "KEYS"
+      ],
+      "compromised": true,
+      "cvss": 4.7
+    },
+    {
+      "id": "API",
+      "restore_hours": 3,
+      "cost_per_hour": 260,
+      "importance": 8,
+      "prerequisites": [
+        "DB"
+      ],
+      "compromised": true,
+      "cvss": 5.4
+    },
+    {
+      "id": "PORTAL",
+      "restore_hours": 2,
+      "cost_per_hour": 140,
+      "importance": 6,
+      "prerequisites": [
+        "API"
+      ],
+      "compromised": true,
+      "cvss": 6.1
+    },
+    {
+      "id": "AUDIT",
+      "restore_hours": 4,
+      "cost_per_hour": 120,
+      "importance": 7,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 6.8
+    },
+    {
+      "id": "REPORTS",
+      "restore_hours": 2,
+      "cost_per_hour": 90,
+      "importance": 4,
+      "prerequisites": [
+        "DB"
+      ],
+      "compromised": true,
+      "cvss": 7.5
+    }
+  ]
+}

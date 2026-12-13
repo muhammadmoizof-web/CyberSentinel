@@ -1,0 +1,87 @@
+{
+  "name": "reference_bank",
+  "incident_type": "ransomware",
+  "description": "Bank network disruption; synthetic educational data.",
+  "assets": [
+    {
+      "id": "DB",
+      "restore_hours": 6,
+      "cost_per_hour": 500,
+      "importance": 10,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.0
+    },
+    {
+      "id": "AUTH",
+      "restore_hours": 2,
+      "cost_per_hour": 350,
+      "importance": 9,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.7
+    },
+    {
+      "id": "APP",
+      "restore_hours": 3,
+      "cost_per_hour": 300,
+      "importance": 8,
+      "prerequisites": [
+        "DB",
+        "AUTH"
+      ],
+      "compromised": true,
+      "cvss": 5.4
+    },
+    {
+      "id": "WEB",
+      "restore_hours": 2,
+      "cost_per_hour": 200,
+      "importance": 6,
+      "prerequisites": [
+        "APP"
+      ],
+      "compromised": true,
+      "cvss": 6.1
+    },
+    {
+      "id": "PAY",
+      "restore_hours": 3,
+      "cost_per_hour": 400,
+      "importance": 9,
+      "prerequisites": [
+        "DB",
+        "AUTH"
+      ],
+      "compromised": true,
+      "cvss": 6.8
+    },
+    {
+      "id": "EMAIL",
+      "restore_hours": 2,
+      "cost_per_hour": 100,
+      "importance": 4,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 7.5
+    },
+    {
+      "id": "FILE",
+      "restore_hours": 4,
+      "cost_per_hour": 150,
+      "importance": 5,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 8.2
+    },
+    {
+      "id": "WS",
+      "restore_hours": 5,
+      "cost_per_hour": 80,
+      "importance": 3,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 8.9
+    }
+  ]
+}

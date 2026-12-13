@@ -1,0 +1,81 @@
+{
+  "name": "ransomware",
+  "incident_type": "ransomware",
+  "description": "Regional enterprise ransomware; synthetic educational data.",
+  "assets": [
+    {
+      "id": "IDENTITY",
+      "restore_hours": 3,
+      "cost_per_hour": 280,
+      "importance": 9,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.0
+    },
+    {
+      "id": "BACKUP",
+      "restore_hours": 5,
+      "cost_per_hour": 320,
+      "importance": 10,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.7
+    },
+    {
+      "id": "DB",
+      "restore_hours": 7,
+      "cost_per_hour": 410,
+      "importance": 9,
+      "prerequisites": [
+        "BACKUP",
+        "IDENTITY"
+      ],
+      "compromised": true,
+      "cvss": 5.4
+    },
+    {
+      "id": "ERP",
+      "restore_hours": 4,
+      "cost_per_hour": 270,
+      "importance": 8,
+      "prerequisites": [
+        "DB"
+      ],
+      "compromised": true,
+      "cvss": 6.1
+    },
+    {
+      "id": "VPN",
+      "restore_hours": 2,
+      "cost_per_hour": 130,
+      "importance": 7,
+      "prerequisites": [
+        "IDENTITY"
+      ],
+      "compromised": true,
+      "cvss": 6.8
+    },
+    {
+      "id": "WEB",
+      "restore_hours": 2,
+      "cost_per_hour": 150,
+      "importance": 6,
+      "prerequisites": [
+        "ERP"
+      ],
+      "compromised": true,
+      "cvss": 7.5
+    },
+    {
+      "id": "MAIL",
+      "restore_hours": 3,
+      "cost_per_hour": 120,
+      "importance": 5,
+      "prerequisites": [
+        "IDENTITY"
+      ],
+      "compromised": true,
+      "cvss": 8.2
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+outputs/
+app_before_ui_redesign.py
+test_pdf_manual.py
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,159 @@
+{
+  "name": "large_synthetic",
+  "incident_type": "ransomware",
+  "description": "Large synthetic infrastructure disruption; synthetic educational data.",
+  "assets": [
+    {
+      "id": "A01",
+      "restore_hours": 2,
+      "cost_per_hour": 300,
+      "importance": 10,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.0
+    },
+    {
+      "id": "A02",
+      "restore_hours": 3,
+      "cost_per_hour": 200,
+      "importance": 8,
+      "prerequisites": [],
+      "compromised": true,
+      "cvss": 4.7
+    },
+    {
+      "id": "A03",
+      "restore_hours": 4,
+      "cost_per_hour": 150,
+      "importance": 7,
+      "prerequisites": [
+        "A01"
+      ],
+      "compromised": true,
+      "cvss": 5.4
+    },
+    {
+      "id": "A04",
+      "restore_hours": 2,
+      "cost_per_hour": 120,
+      "importance": 6,
+      "prerequisites": [
+        "A01"
+      ],
+      "compromised": true,
+      "cvss": 6.1
+    },
+    {
+      "id": "A05",
+      "restore_hours": 5,
+      "cost_per_hour": 320,
+      "importance": 9,
+      "prerequisites": [
+        "A02"
+      ],
+      "compromised": true,
+      "cvss": 6.8
+    },
+    {
+      "id": "A06",
+      "restore_hours": 3,
+      "cost_per_hour": 220,
+      "importance": 8,
+      "prerequisites": [
+        "A03"
+      ],
+      "compromised": true,
+      "cvss": 7.5
+    },
+    {
+      "id": "A07",
+      "restore_hours": 4,
+      "cost_per_hour": 180,
+      "importance": 7,
+      "prerequisites": [
+        "A04"
+      ],
+      "compromised": true,
+      "cvss": 8.2
+    },
+    {
+      "id": "A08",
+      "restore_hours": 2,
+      "cost_per_hour": 140,
+      "importance": 6,
+      "prerequisites": [
+        "A05"
+      ],
+      "compromised": true,
+      "cvss": 8.9
+    },
+    {
+      "id": "A09",
+      "restore_hours": 3,
+      "cost_per_hour": 260,
+      "importance": 9,
+      "prerequisites": [
+        "A06"
+      ],
+      "compromised": true,
+      "cvss": 4.1
+    },
+    {
+      "id": "A10",
+      "restore_hours": 5,
+      "cost_per_hour": 110,
+      "importance": 5,
+      "prerequisites": [
+        "A07"
+      ],
+      "compromised": true,
+      "cvss": 4.8
+    },
+    {
+      "id": "A11",
+      "restore_hours": 2,
+      "cost_per_hour": 170,
+      "importance": 8,
+      "prerequisites": [
+        "A08"
+      ],
+      "compromised": true,
+      "cvss": 5.5
+    },
+    {
+      "id": "A12",
+      "restore_hours": 4,
+      "cost_per_hour": 200,
+      "importance": 8,
+      "prerequisites": [
+        "A09",
+        "A11"
+      ],
+      "compromised": true,
+      "cvss": 6.2
+    },
+    {
+      "id": "A13",
+      "restore_hours": 2,
+      "cost_per_hour": 100,
+      "importance": 4,
+      "prerequisites": [
+        "A10"
+      ],
+      "compromised": true,
+      "cvss": 6.9
+    },
+    {
+      "id": "A14",
+      "restore_hours": 3,
+      "cost_per_hour": 130,
+      "importance": 6,
+      "prerequisites": [
+        "A12",
+        "A13"
+      ],
+      "compromised": true,
+      "cvss": 7.6
+    }
+  ]
+}
